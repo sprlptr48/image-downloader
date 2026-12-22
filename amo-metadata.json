@@ -1,0 +1,7 @@
+{
+  "summary": {
+    "en-US": "Save the images on a page as separate files in their original format, or as one ZIP. No data collection."
+  },
+  "categories": { "firefox": ["photos-music-videos"] },
+  "version": { "license": "MIT", "compatibility": ["firefox", "android"] }
+}

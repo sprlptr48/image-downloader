@@ -1,0 +1,7 @@
+web-ext-artifacts/
+dist/
+*.xpi
+*.zip
+.amo-upload-uuid
+.env
+node_modules/
